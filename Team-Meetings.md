@@ -6,7 +6,7 @@ Thursday: stand up 1 - 7:45-8
 
 Tuesday: stand up 2 - 7:15-7:30
 
-Friday: 30 min block - 2-5 pm
+Friday: 30 min block - 2-2:30 pm (alternate time slots available until 5)
 
-Saturday: 30 min block - 6-9 pm 
+Saturday: 30 min block - 7-7:30 pm (alternate time slots available from 6 to 9)
 
